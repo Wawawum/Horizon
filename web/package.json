@@ -32,7 +32,7 @@
     "@codemirror/view": "^6.36.4",
     "@lezer/highlight": "^1.2.1",
     "@zumer/snapdom": "3.8.3",
-    "ckeditor5": "49.0.0",
+    "ckeditor5": "49.3.2",
     "dompurify": "3.5.0",
     "marked": "18.3.0",
     "mind-elixir": "6.0.3"
